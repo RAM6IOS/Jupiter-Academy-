@@ -1,0 +1,829 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jupiter Academy — Activités éducatives et programmes pour enfants et adolescents</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4772bc94ebe0009c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#18243C',
+        'on-deep-navy': '#FFFFFF',
+        'gold': '#D4A23E',
+        'on-gold': '#18243C',
+        'silver': '#AEB6C0',
+        'on-silver': '#18243C',
+        'light-background': '#F5F6F8',
+        'white': '#FFFFFF',
+        'primary': '#18243C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D8E2FF',
+        'on-primary-container': '#0F1B33',
+        'secondary': '#D4A23E',
+        'on-secondary': '#18243C',
+        'secondary-container': '#FFEED7',
+        'on-secondary-container': '#271900',
+        'surface': '#FFFFFF',
+        'surface-container-low': '#FCFCFF',
+        'surface-container': '#F5F6F8',
+        'surface-container-high': '#EAF1FC',
+        'on-surface': '#18243C',
+        'on-surface-variant': '#404850',
+        'outline': '#707881',
+        'outline-variant': '#DBE3EE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#14532D',
+        'on-success': '#FFFFFF',
+        'cat-langues': '#1E40AF',
+        'cat-langues-bg': '#EFF6FF',
+        'cat-soutien': '#0F766E',
+        'cat-soutien-bg': '#F0FDFA',
+        'cat-prep': '#7C5800',
+        'cat-prep-bg': '#FFEED7',
+        'cat-arabe': '#9A3412',
+        'cat-arabe-bg': '#FFF7ED',
+        'cat-creatif': '#6D28D9',
+        'cat-creatif-bg': '#F5F3FF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-screen flex flex-col bg-surface text-on-surface font-body">
+
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-40 bg-primary text-on-primary border-b border-silver/20">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+      <a href="Accueil.html" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWheWizsLDfs5F_vDsyAsNksPlRf4iiAfxIu2o7syJzpRitkxHok1044ZwLrcuy1PUtF1vTfY0zdFyhjeRy2lypXp4fXSYzFWXdpPX_C8bHMSG4EYzo_5vsj9Pu9c-gI1XLbNA2nv_Mv2a8kL0YYUr8el9qvFtOypJsyXEjvzvARd6mkzx4LM7EoSArVQq0C3yirdTLugu_4SQABXI0LEhEv9F_oujx0-HoYsKvQeC5dJHHr2DS2cF0jI" alt="Logo Jupiter Academy" class="w-11 h-11 rounded-DEFAULT object-cover border border-secondary/40" data-stitch-original-src="af0f8f40a4d7553e===../../uploads/893978781_1026928283791349_7330595170767-f9a4b6.jpg">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md sm:text-title-lg text-on-primary leading-tight">Jupiter Academy</span>
+          <span class="hidden sm:block font-label text-label-sm text-silver">Activités &amp; Formations</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigation principale" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="Accueil.html" class="font-label text-label-lg text-secondary border-b-2 border-secondary pb-1">Accueil</a>
+        <a href="../categorie-activites/CategorieActivites.html" class="font-label text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change">Activités</a>
+        <a href="../detail-programme/DetailProgramme.html" class="font-label text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change">Programmes</a>
+        <a href="#galerie" class="font-label text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change">Galerie</a>
+        <a href="#accompagnement" class="font-label text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change">Parents</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <button type="button" onclick="openRegistrationModal(&#39;&#39;)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-1.5 sm:gap-gutter-sm px-3 sm:px-gutter-md py-2 sm:py-2.5 rounded-DEFAULT bg-secondary text-on-secondary font-label hover:bg-secondary-container transition-colors duration-state-change">
+          <span class="hidden sm:inline-block material-symbols-outlined text-title-md" aria-hidden="true">edit_calendar</span>
+          <span data-design-text-token="label-lg" class="text-label-lg whitespace-nowrap">Inscrire mon enfant</span>
+        </button>
+        <button type="button" onclick="toggleMobileMenu()" aria-label="Ouvrir le menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-surface/10 text-on-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t border-silver/20 bg-primary px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="Accueil.html" class="font-label text-label-lg text-secondary py-1">Accueil</a>
+      <a href="../categorie-activites/CategorieActivites.html" class="font-label text-label-lg text-on-primary py-1">Activités</a>
+      <a href="../detail-programme/DetailProgramme.html" class="font-label text-label-lg text-on-primary py-1">Programmes</a>
+      <a href="#galerie" class="font-label text-label-lg text-on-primary py-1">Galerie</a>
+      <a href="#accompagnement" class="font-label text-label-lg text-on-primary py-1">Parents</a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="bg-primary text-on-primary py-gutter-xl lg:py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 rounded-full bg-surface/10 border border-secondary/40">
+            <span class="material-symbols-outlined text-label-lg text-secondary" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-sm text-on-primary">Découvrir les activités · Choisir un programme · S&#39;inscrire facilement</span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance">
+            Découvrez. Apprenez. Développez votre potentiel.
+          </h1>
+
+          <p class="font-body text-body-lg text-silver max-w-prose text-pretty">
+            Des programmes éducatifs, des formations et des activités créatives pour accompagner les enfants, les adolescents et les apprenants dans leur développement.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#catalogue-activites" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-secondary text-on-secondary font-label hover:bg-secondary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg">Explorer nos activités</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+            </a>
+
+            <a href="#accompagnement" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT border border-silver/40 text-on-primary font-label hover:bg-surface/10 transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg">Découvrir l&#39;académie</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="relative rounded-xl overflow-hidden border border-secondary/30 shadow-xl">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtO0MDZA0owdTENrHyOTSr64pgQPKzqqG9Cn4NdtsKt4akSVpudv8OysCJHwwmsrg5sOh9FpTTxURh7-R2WbEQiQVIZcm6Xo1beQ0moZpCxp-WuyVwYB9VLQjhO16ppSvkRQkX3pfUz9kFtIWo96K-ZZirFT739mC4ZsXIEX5Vi475GT9SUmP8FzDZNNF28jSVizSDuvOVtepfp2TQwBEmo9Tm_OWLUiUweXOcZPwQSpMi9do" alt="Enfants et adolescents participant à des ateliers éducatifs" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="9afb9f83ac5e6a1b===../../images/hero_academy.jpg">
+            <div class="bg-surface text-on-surface p-gutter-md flex items-center justify-between gap-gutter-md border-t border-outline-variant">
+              <div>
+                <p class="font-title text-title-md text-on-surface">5 pôles d&#39;activités</p>
+                <p class="font-body text-label-sm text-on-surface-variant">12 programmes encadrés · Enfants &amp; Adolescents</p>
+              </div>
+              <a href="../categorie-activites/CategorieActivites.html" class="inline-flex items-center gap-1 font-label text-label-lg text-primary hover:text-secondary">
+                <span>Voir tout</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Categories Visual Strip -->
+    <section class="bg-surface-container py-gutter-xl border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Nos catégories d&#39;activités</h2>
+            <p class="font-body text-body-md text-on-surface-variant mt-1">Chaque domaine dispose de son univers pédagogique et de programmes dédiés.</p>
+          </div>
+          <a href="../categorie-activites/CategorieActivites.html" class="inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+            <span>Explorer les pages par catégorie</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+          <a href="../categorie-activites/CategorieActivites.html?cat=langues" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col p-gutter-lg bg-surface rounded-lg border border-outline-variant hover:border-cat-langues transition-colors duration-state-change gap-gutter-sm h-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-cat-langues-bg text-cat-langues font-label text-label-sm">Langues</span>
+              <span class="material-symbols-outlined text-title-lg text-cat-langues" aria-hidden="true">translate</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Français &amp; Anglais</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex-1">Expression orale, compréhension et aisance linguistique.</p>
+          </a>
+
+          <a href="../categorie-activites/CategorieActivites.html?cat=soutien" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col p-gutter-lg bg-surface rounded-lg border border-outline-variant hover:border-cat-soutien transition-colors duration-state-change gap-gutter-sm h-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-cat-soutien-bg text-cat-soutien font-label text-label-sm">Soutien scolaire</span>
+              <span class="material-symbols-outlined text-title-lg text-cat-soutien" aria-hidden="true">menu_book</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Accompagnement &amp; Renforcement</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex-1">Méthodologie, consolidation des acquis et confiance scolaire.</p>
+          </a>
+
+          <a href="../categorie-activites/CategorieActivites.html?cat=preparation" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col p-gutter-lg bg-surface rounded-lg border border-outline-variant hover:border-cat-prep transition-colors duration-state-change gap-gutter-sm h-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-cat-prep-bg text-cat-prep font-label text-label-sm">Préparation scolaire</span>
+              <span class="material-symbols-outlined text-title-lg text-cat-prep" aria-hidden="true">extension</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Préparatoire &amp; Montessori</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex-1">Éveil aux matières fondamentales et autonomie progressive.</p>
+          </a>
+
+          <a href="../categorie-activites/CategorieActivites.html?cat=arabe" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col p-gutter-lg bg-surface rounded-lg border border-outline-variant hover:border-cat-arabe transition-colors duration-state-change gap-gutter-sm h-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-cat-arabe-bg text-cat-arabe font-label text-label-sm">Langue arabe</span>
+              <span class="material-symbols-outlined text-title-lg text-cat-arabe" aria-hidden="true">edit_note</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Grammaire &amp; Ateliers</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex-1">Maîtrise de la langue, rédaction et exercices pratiques.</p>
+          </a>
+
+          <a href="../categorie-activites/CategorieActivites.html?cat=creatifs" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col p-gutter-lg bg-surface rounded-lg border border-outline-variant hover:border-cat-creatif transition-colors duration-state-change gap-gutter-sm h-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-cat-creatif-bg text-cat-creatif font-label text-label-sm">Ateliers créatifs</span>
+              <span class="material-symbols-outlined text-title-lg text-cat-creatif" aria-hidden="true">palette</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Arts &amp; Création</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex-1">Activités manuelles, expression artistique et décoration.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Activities Catalog -->
+    <section id="catalogue-activites" class="py-gutter-xl lg:py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Catalogue des activités</h2>
+            <p class="font-body text-body-md text-on-surface-variant mt-1 max-w-prose">
+              Sélectionnez une catégorie pour explorer les programmes confirmés par l&#39;académie et envoyer une demande d&#39;inscription.
+            </p>
+          </div>
+          <span class="font-mono text-mono-sm text-on-surface-variant bg-surface-container px-3 py-1.5 rounded-full border border-outline-variant self-start">
+            Catalogue éditable · 12 programmes répertoriés
+          </span>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div role="tablist" aria-label="Filtrer les programmes par catégorie" class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" role="tab" aria-selected="true" data-filter="all" onclick="filterPrograms(&#39;all&#39;, this)" class="filter-tab px-gutter-md py-2 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            Toutes les activités
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="langues" onclick="filterPrograms(&#39;langues&#39;, this)" class="filter-tab px-gutter-md py-2 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+            Langues
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="soutien" onclick="filterPrograms(&#39;soutien&#39;, this)" class="filter-tab px-gutter-md py-2 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+            Soutien scolaire
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="preparation" onclick="filterPrograms(&#39;preparation&#39;, this)" class="filter-tab px-gutter-md py-2 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+            Préparation scolaire
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="arabe" onclick="filterPrograms(&#39;arabe&#39;, this)" class="filter-tab px-gutter-md py-2 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+            Langue arabe
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="creatifs" onclick="filterPrograms(&#39;creatifs&#39;, this)" class="filter-tab px-gutter-md py-2 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+            Ateliers créatifs
+          </button>
+        </div>
+
+        <!-- Program Cards Grid -->
+        <div id="programs-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated cleanly via JS from the confirmed editable catalog -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Parent Experience Section -->
+    <section id="accompagnement" class="py-gutter-xl lg:py-section bg-surface-container border-y border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="max-w-2xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+            Un accompagnement adapté à chaque apprenant.
+          </h2>
+          <p class="font-body text-body-lg text-on-surface-variant mt-2 text-pretty">
+            Nous facilitons chaque étape pour les parents : de la compréhension des objectifs jusqu&#39;à la prise de contact directe avec notre équipe pédagogique.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col p-gutter-lg bg-surface rounded-lg border border-outline-variant shadow-sm gap-gutter-sm h-full">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-secondary" aria-hidden="true">fact_check</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Informations claires sur les programmes</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Chaque fiche détaille les objectifs d&#39;apprentissage, les contenus abordés et les modalités confirmées.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col p-gutter-lg bg-surface rounded-lg border border-outline-variant shadow-sm gap-gutter-sm h-full">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-secondary" aria-hidden="true">edit_document</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Demandes d&#39;inscription simplifiées</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Un formulaire direct pré-rempli avec le programme choisi permet de soumettre votre demande en moins d&#39;une minute.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col p-gutter-lg bg-surface rounded-lg border border-outline-variant shadow-sm gap-gutter-sm h-full">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-secondary" aria-hidden="true">category</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Catégories d&#39;activités organisées</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Langues, soutien scolaire, préparation scolaire, langue arabe et ateliers créatifs clairement structurés.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col p-gutter-lg bg-surface rounded-lg border border-outline-variant shadow-sm gap-gutter-sm h-full">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-secondary" aria-hidden="true">forum</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Communication directe avec l&#39;académie</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Indiquez les besoins spécifiques de votre enfant et recevez un retour personnalisé de l&#39;équipe pédagogique.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col p-gutter-lg bg-surface rounded-lg border border-outline-variant shadow-sm gap-gutter-sm h-full">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-secondary" aria-hidden="true">schedule</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Accès facile aux horaires et annonces</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose">
+              Consultez la disponibilité des créneaux confirmés, les groupes ouverts et les prochaines sessions d&#39;ateliers dès leur publication par l&#39;académie.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities & Workshops Gallery -->
+    <section id="galerie" class="py-gutter-xl lg:py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Galerie des activités &amp; ateliers</h2>
+            <p class="font-body text-body-md text-on-surface-variant mt-1">
+              Aperçu illustratif des univers d&#39;apprentissage : langues, ateliers éducatifs, création artistique, parcours enfants et adolescents.
+            </p>
+          </div>
+          <span class="font-label text-label-sm text-on-surface-variant bg-surface-container px-3 py-1.5 rounded-full border border-outline-variant self-start">
+            Photographies illustratives
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+          <figure class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBiuHSVeCHYcJLEFrSDmPROj8-YsgMTJIisLE8EKzfFW-mJgIWomeYH4ec82nIPjvvjlVqkS_EwVvBEXltQm0x45T4eNYO5Ezanj2cKiRFAo1PkFg1CJq7cf3Ozi9T85kWjdQ3T4lDtdMS72LVhBRaiZNN4kmwGsuRlYIyhh_uaYaD7gpQ9q-pVzbOKt56sp4DwqH5e2To0fMd1sllx5d59PqqJNU4wbprT146OJigFhQChUsc" alt="Illustration d&#39;apprentissage des langues" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="e1f5121e646bf51f===../../images/cat_langues.jpg">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface">Apprentissage des langues</span>
+              <span class="font-label text-label-sm text-cat-langues bg-cat-langues-bg px-2.5 py-1 rounded-full">Français &amp; Anglais</span>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoZ1T-35yfsMQriFJrFsFO6pi0oobjg-xrn3HGY1DUuDgzvcIWTBsr-ts_i_rcfYxoatrCF7uRcIPGfs-z6gi56NTTIXsJo-JtFlRr84b7UeDh6VAqXbkNpzbICHZ8Jz8R6ETHp4Qsfbks4pBbp8E6AGkXD3OSgkBqlFugNQSjg27y7j1jUnXNMcjNgdM6XCPZonFcbgqzuMDLaT3TStrKlfA21DVn1WvybiULMbeaq5eAlzQ" alt="Illustration d&#39;ateliers éducatifs et soutien" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="7008ceaca407c379===../../images/cat_soutien.jpg">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface">Ateliers éducatifs</span>
+              <span class="font-label text-label-sm text-cat-soutien bg-cat-soutien-bg px-2.5 py-1 rounded-full">Soutien scolaire</span>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeyM_Prp7HYL7hv69gr7HOn_XbfvRQASkI2mDS3VDdJGXO_avgqS_u75khPMs7kEsz1H7dLToIIRiwmQAD17JSkqEH-ws8TIyhK6BwOtWDFuGbVRryci-jUCW3kDiZiZancLyNmMsAf_EOzYSghrttrHyhuuy56pyhgyGoQrtL7OprxEDSqwEAQrMGH_zBtGOV408ZSGfhhlJiEenQ7d0VKBvdCqgT1lfs7g10U8xYQWZES3g" alt="Illustration d&#39;activités créatives et artistiques" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="b374951604a3e3a9===../../images/cat_creatif.jpg">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface">Activités créatives</span>
+              <span class="font-label text-label-sm text-cat-creatif bg-cat-creatif-bg px-2.5 py-1 rounded-full">Arts &amp; Décoration</span>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD755kPGb7gowcyDRPM4B4DURGqSLAK-y9TIAVH5og05K34fnZS_bQ4xaIdvwKB2gbXb3klH8NTigNKMuWUM9_7oKyvrr14G2RO1B8FdObxPIYkZi2aDvxvRAo-8gwPaTdc28WtMxQmzg_WwOofcOI5qNdUA_C2rMEBlLFTJRO3uxvR8_oFOZ7LnSs2qy7ptwY0AhR91wb7Doh0vILH8Oj0-dL3JQ2NbiAynSz4y3qijmY" alt="Illustration d&#39;activités d&#39;éveil pour enfants" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="6f6a6ac16db68190===../../images/cat_prep.jpg">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface">Parcours enfants</span>
+              <span class="font-label text-label-sm text-cat-prep bg-cat-prep-bg px-2.5 py-1 rounded-full">Éveil &amp; Montessori</span>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaraKz8Sjmd3X9UbFv-iWvC1xLpSozcbfI7iReK00LS-VKVn0XMQjm1ES_OyBWRttRL0-mk4plI2uaxuQTliQguKnVsKl7Kwyi329YwCDbdL_37cffQjHOfjzS7203YR4JsnTtdCp-lL4FU3I4B1nPIHDkoSBIl7DNW3Y3pCI1HCnhSdGk1qFDlNNCpcin3qyvRm1Ti3gbcTuhQKg1ua9yTIlGMv3SVyobVVttVEIBVF8MllHePyo-Vd7lDEGbQA" alt="Illustration d&#39;ateliers pour adolescents" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="28efbdd036162805===../../images/gallery_teen_workshop.jpg">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface">Ateliers adolescents</span>
+              <span class="font-label text-label-sm text-primary bg-primary-container px-2.5 py-1 rounded-full">Projets &amp; Méthode</span>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBomcW3kIVG6XMUDTXhM0Aj8SmyQ79giBtRlJs4At1H8gidmDBR48n3aUW7lWWQJnKWBRG48M1qylOgqpFlQoHfysyvMC8oNPgJUPic91HWe6116VkHwtmL2P8n5ReFcdYLxoyZzdC3a5ZbiJ3d98wzkNoMcXz0ln0r22xnk0nQ13iHiPiTAS_nRPyKeyOBguJyUzyKCs0ja-d1Gvf8TiFSW32CRvOQABft12cMEdVmfMhD" alt="Illustration d&#39;ateliers de langue arabe" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="bd3ac5569042f76a===../../images/cat_arabe.jpg">
+            <figcaption class="p-gutter-md flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface">Ateliers de langue arabe</span>
+              <span class="font-label text-label-sm text-cat-arabe bg-cat-arabe-bg px-2.5 py-1 rounded-full">Grammaire &amp; Pratique</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-on-primary border-t border-silver/20 py-gutter-xl">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWheWizsLDfs5F_vDsyAsNksPlRf4iiAfxIu2o7syJzpRitkxHok1044ZwLrcuy1PUtF1vTfY0zdFyhjeRy2lypXp4fXSYzFWXdpPX_C8bHMSG4EYzo_5vsj9Pu9c-gI1XLbNA2nv_Mv2a8kL0YYUr8el9qvFtOypJsyXEjvzvARd6mkzx4LM7EoSArVQq0C3yirdTLugu_4SQABXI0LEhEv9F_oujx0-HoYsKvQeC5dJHHr2DS2cF0jI" alt="Logo Jupiter Academy" class="w-10 h-10 rounded-DEFAULT object-cover" data-stitch-original-src="af0f8f40a4d7553e===../../uploads/893978781_1026928283791349_7330595170767-f9a4b6.jpg">
+          <span class="font-headline text-title-lg text-on-primary">Jupiter Academy</span>
+        </div>
+        <p class="font-body text-body-md text-silver max-w-xs">
+          Plateforme d&#39;activités éducatives, de formations et d&#39;ateliers créatifs pour enfants et adolescents.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-secondary">Explorer les activités</h3>
+        <nav aria-label="Navigation pied de page" class="flex flex-col gap-1.5">
+          <a href="../categorie-activites/CategorieActivites.html?cat=langues" class="font-body text-body-md text-silver hover:text-on-primary">Langues (Français, Anglais)</a>
+          <a href="../categorie-activites/CategorieActivites.html?cat=soutien" class="font-body text-body-md text-silver hover:text-on-primary">Soutien scolaire</a>
+          <a href="../categorie-activites/CategorieActivites.html?cat=preparation" class="font-body text-body-md text-silver hover:text-on-primary">Préparation scolaire</a>
+          <a href="../categorie-activites/CategorieActivites.html?cat=arabe" class="font-body text-body-md text-silver hover:text-on-primary">Langue arabe</a>
+          <a href="../categorie-activites/CategorieActivites.html?cat=creatifs" class="font-body text-body-md text-silver hover:text-on-primary">Ateliers créatifs</a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-secondary">Inscription directe</h3>
+        <p class="font-body text-body-md text-silver">
+          Une question sur un programme ou les horaires ? Envoyez une demande d&#39;inscription en ligne.
+        </p>
+        <button type="button" onclick="openRegistrationModal(&#39;&#39;)" class="self-start inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-DEFAULT bg-secondary text-on-secondary font-label text-label-lg hover:bg-secondary-container transition-colors duration-state-change">
+          <span>Inscrire mon enfant</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Direct Registration Modal -->
+  <dialog id="registration-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-reg-title" aria-describedby="modal-reg-desc" class="w-full max-w-xl rounded-xl bg-surface text-on-surface border border-outline-variant p-0 shadow-xl backdrop:bg-deep-navy/70">
+    <header class="flex items-start justify-between p-gutter-lg border-b border-outline-variant gap-gutter-md">
+      <div>
+        <h2 id="modal-reg-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Inscrire mon enfant</h2>
+        <p id="modal-reg-desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Demande d&#39;inscription sans engagement. Notre équipe vous recontacte rapidement.</p>
+      </div>
+      <button type="button" onclick="closeRegistrationModal()" aria-label="Fermer la fenêtre" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <form id="modal-registration-form" onsubmit="submitRegistrationForm(event)" class="p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-on-surface">Nom du parent *</span>
+          <input required type="text" id="reg-parent-name" placeholder="Ex. Samira Mansouri" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-on-surface">Nom de l&#39;enfant *</span>
+          <input required type="text" id="reg-child-name" placeholder="Ex. Adam Mansouri" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+        </label>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-on-surface">Âge de l&#39;enfant *</span>
+          <input required type="number" min="3" max="18" id="reg-child-age" placeholder="Ex. 9" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-on-surface">Numéro de téléphone *</span>
+          <input required type="tel" id="reg-phone" placeholder="Ex. 06 00 00 00 00" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+        </label>
+      </div>
+
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-on-surface">Adresse e-mail (optionnel)</span>
+        <input type="email" id="reg-email" placeholder="parent@exemple.com" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+      </label>
+
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-on-surface">Programme souhaité *</span>
+        <select required id="reg-program" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+          <option value>Choisir un programme...</option>
+          <option value="Langues — Français">Langues — Français</option>
+          <option value="Langues — Anglais">Langues — Anglais</option>
+          <option value="Soutien scolaire — Accompagnement scolaire">Soutien scolaire — Accompagnement scolaire</option>
+          <option value="Soutien scolaire — Renforcement des apprentissages">Soutien scolaire — Renforcement des apprentissages</option>
+          <option value="Préparation scolaire — Programme préparatoire">Préparation scolaire — Programme préparatoire</option>
+          <option value="Préparation scolaire — Initiation aux matières fondamentales">Préparation scolaire — Initiation aux matières fondamentales</option>
+          <option value="Préparation scolaire — Activités Montessori">Préparation scolaire — Activités Montessori</option>
+          <option value="Langue arabe — Grammaire et expression">Langue arabe — Grammaire et expression</option>
+          <option value="Langue arabe — Ateliers d&#39;application et exercices">Langue arabe — Ateliers d&#39;application et exercices</option>
+          <option value="Ateliers créatifs — Activités manuelles">Ateliers créatifs — Activités manuelles</option>
+          <option value="Ateliers créatifs — Ateliers artistiques">Ateliers créatifs — Ateliers artistiques</option>
+          <option value="Ateliers créatifs — Création et décoration">Ateliers créatifs — Création et décoration</option>
+        </select>
+      </label>
+
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-on-surface">Message complémentaire</span>
+        <textarea id="reg-message" rows="3" placeholder="Disponibilités souhaitées, niveau actuel ou questions..." class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container"></textarea>
+      </label>
+
+      <div id="modal-reg-confirmation" class="hidden p-gutter-md rounded-lg bg-cat-soutien-bg border border-cat-soutien/30 text-on-surface flex flex-col gap-1">
+        <div class="flex items-center gap-gutter-sm font-title text-title-md text-cat-soutien">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+          <span>Demande prête pour l&#39;académie</span>
+        </div>
+        <p id="modal-reg-confirmation-text" class="font-body text-body-md text-on-surface"></p>
+        <p class="font-label text-label-sm text-on-surface-variant">
+          Note prototype : cette interface simule l&#39;envoi. Aucune donnée n&#39;a été transmise ni enregistrée sur un serveur distant.
+        </p>
+      </div>
+
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-md border-t border-outline-variant">
+        <button type="button" onclick="closeRegistrationModal()" class="px-gutter-lg py-2.5 rounded-DEFAULT border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container">
+          Fermer
+        </button>
+        <button type="submit" class="px-gutter-lg py-2.5 rounded-DEFAULT bg-secondary text-on-secondary font-label text-label-lg hover:bg-secondary-container transition-colors duration-state-change">
+          Envoyer la demande
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script data-stitch-original-script="e1f5121e646bf51f===../../images/cat_langues.jpg|||e1f5121e646bf51f===../../images/cat_langues.jpg|||7008ceaca407c379===../../images/cat_soutien.jpg|||7008ceaca407c379===../../images/cat_soutien.jpg|||6f6a6ac16db68190===../../images/cat_prep.jpg|||6f6a6ac16db68190===../../images/cat_prep.jpg|||6f6a6ac16db68190===../../images/cat_prep.jpg|||bd3ac5569042f76a===../../images/cat_arabe.jpg|||bd3ac5569042f76a===../../images/cat_arabe.jpg|||b374951604a3e3a9===../../images/cat_creatif.jpg|||b374951604a3e3a9===../../images/cat_creatif.jpg|||b374951604a3e3a9===../../images/cat_creatif.jpg">
+    const PROGRAMS_CATALOG = [
+      {
+        id: 'francais',
+        category: 'langues',
+        categoryLabel: 'Langues',
+        badgeClass: 'bg-cat-langues-bg text-cat-langues',
+        title: 'Français',
+        fullTitle: 'Langues — Français',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBiuHSVeCHYcJLEFrSDmPROj8-YsgMTJIisLE8EKzfFW-mJgIWomeYH4ec82nIPjvvjlVqkS_EwVvBEXltQm0x45T4eNYO5Ezanj2cKiRFAo1PkFg1CJq7cf3Ozi9T85kWjdQ3T4lDtdMS72LVhBRaiZNN4kmwGsuRlYIyhh_uaYaD7gpQ9q-pVzbOKt56sp4DwqH5e2To0fMd1sllx5d59PqqJNU4wbprT146OJigFhQChUsc',
+        age: 'Tranche d\'âge : Enfants & Adolescents (à confirmer)',
+        schedule: 'Horaires : Selon le groupe confirmé',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Développer l\'aisance à l\'oral, la compréhension de lecture et la qualité de l\'expression écrite à travers des ateliers interactifs.'
+      },
+      {
+        id: 'anglais',
+        category: 'langues',
+        categoryLabel: 'Langues',
+        badgeClass: 'bg-cat-langues-bg text-cat-langues',
+        title: 'Anglais',
+        fullTitle: 'Langues — Anglais',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBiuHSVeCHYcJLEFrSDmPROj8-YsgMTJIisLE8EKzfFW-mJgIWomeYH4ec82nIPjvvjlVqkS_EwVvBEXltQm0x45T4eNYO5Ezanj2cKiRFAo1PkFg1CJq7cf3Ozi9T85kWjdQ3T4lDtdMS72LVhBRaiZNN4kmwGsuRlYIyhh_uaYaD7gpQ9q-pVzbOKt56sp4DwqH5e2To0fMd1sllx5d59PqqJNU4wbprT146OJigFhQChUsc',
+        age: 'Tranche d\'âge : Enfants & Adolescents (à confirmer)',
+        schedule: 'Horaires : Selon le groupe confirmé',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Pratique vivante de l\'anglais par le dialogue, les mises en situation et l\'enrichissement progressif du vocabulaire.'
+      },
+      {
+        id: 'accompagnement-scolaire',
+        category: 'soutien',
+        categoryLabel: 'Soutien scolaire',
+        badgeClass: 'bg-cat-soutien-bg text-cat-soutien',
+        title: 'Accompagnement scolaire',
+        fullTitle: 'Soutien scolaire — Accompagnement scolaire',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBoZ1T-35yfsMQriFJrFsFO6pi0oobjg-xrn3HGY1DUuDgzvcIWTBsr-ts_i_rcfYxoatrCF7uRcIPGfs-z6gi56NTTIXsJo-JtFlRr84b7UeDh6VAqXbkNpzbICHZ8Jz8R6ETHp4Qsfbks4pBbp8E6AGkXD3OSgkBqlFugNQSjg27y7j1jUnXNMcjNgdM6XCPZonFcbgqzuMDLaT3TStrKlfA21DVn1WvybiULMbeaq5eAlzQ',
+        age: 'Tranche d\'âge : Primaire & Collège (à confirmer)',
+        schedule: 'Horaires : À confirmer selon le niveau',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Un suivi régulier pour aider l\'élève à organiser son travail, comprendre ses leçons et gagner en autonomie.'
+      },
+      {
+        id: 'renforcement-apprentissages',
+        category: 'soutien',
+        categoryLabel: 'Soutien scolaire',
+        badgeClass: 'bg-cat-soutien-bg text-cat-soutien',
+        title: 'Renforcement des apprentissages',
+        fullTitle: 'Soutien scolaire — Renforcement des apprentissages',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBoZ1T-35yfsMQriFJrFsFO6pi0oobjg-xrn3HGY1DUuDgzvcIWTBsr-ts_i_rcfYxoatrCF7uRcIPGfs-z6gi56NTTIXsJo-JtFlRr84b7UeDh6VAqXbkNpzbICHZ8Jz8R6ETHp4Qsfbks4pBbp8E6AGkXD3OSgkBqlFugNQSjg27y7j1jUnXNMcjNgdM6XCPZonFcbgqzuMDLaT3TStrKlfA21DVn1WvybiULMbeaq5eAlzQ',
+        age: 'Tranche d\'âge : À confirmer selon les besoins',
+        schedule: 'Horaires : Sessions ciblées (à confirmer)',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Consolidation ciblée des notions essentielles avec des exercices adaptés au rythme de chaque apprenant.'
+      },
+      {
+        id: 'programme-preparatoire',
+        category: 'preparation',
+        categoryLabel: 'Préparation scolaire',
+        badgeClass: 'bg-cat-prep-bg text-cat-prep',
+        title: 'Programme préparatoire',
+        fullTitle: 'Préparation scolaire — Programme préparatoire',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrD755kPGb7gowcyDRPM4B4DURGqSLAK-y9TIAVH5og05K34fnZS_bQ4xaIdvwKB2gbXb3klH8NTigNKMuWUM9_7oKyvrr14G2RO1B8FdObxPIYkZi2aDvxvRAo-8gwPaTdc28WtMxQmzg_WwOofcOI5qNdUA_C2rMEBlLFTJRO3uxvR8_oFOZ7LnSs2qy7ptwY0AhR91wb7Doh0vILH8Oj0-dL3JQ2NbiAynSz4y3qijmY',
+        age: 'Tranche d\'âge : Préscolaire (à confirmer)',
+        schedule: 'Horaires : À confirmer par l\'académie',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Préparer sereinement l\'entrée dans les apprentissages structurés grâce à des activités d\'éveil progressives.'
+      },
+      {
+        id: 'initiation-fondamentales',
+        category: 'preparation',
+        categoryLabel: 'Préparation scolaire',
+        badgeClass: 'bg-cat-prep-bg text-cat-prep',
+        title: 'Initiation aux matières fondamentales',
+        fullTitle: 'Préparation scolaire — Initiation aux matières fondamentales',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrD755kPGb7gowcyDRPM4B4DURGqSLAK-y9TIAVH5og05K34fnZS_bQ4xaIdvwKB2gbXb3klH8NTigNKMuWUM9_7oKyvrr14G2RO1B8FdObxPIYkZi2aDvxvRAo-8gwPaTdc28WtMxQmzg_WwOofcOI5qNdUA_C2rMEBlLFTJRO3uxvR8_oFOZ7LnSs2qy7ptwY0AhR91wb7Doh0vILH8Oj0-dL3JQ2NbiAynSz4y3qijmY',
+        age: 'Tranche d\'âge : Jeunes apprenants (à confirmer)',
+        schedule: 'Horaires : À confirmer par l\'académie',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Découverte structurée des bases de la lecture, du calcul et de la logique dans un cadre bienveillant.'
+      },
+      {
+        id: 'activites-montessori',
+        category: 'preparation',
+        categoryLabel: 'Préparation scolaire',
+        badgeClass: 'bg-cat-prep-bg text-cat-prep',
+        title: 'Activités Montessori',
+        fullTitle: 'Préparation scolaire — Activités Montessori',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrD755kPGb7gowcyDRPM4B4DURGqSLAK-y9TIAVH5og05K34fnZS_bQ4xaIdvwKB2gbXb3klH8NTigNKMuWUM9_7oKyvrr14G2RO1B8FdObxPIYkZi2aDvxvRAo-8gwPaTdc28WtMxQmzg_WwOofcOI5qNdUA_C2rMEBlLFTJRO3uxvR8_oFOZ7LnSs2qy7ptwY0AhR91wb7Doh0vILH8Oj0-dL3JQ2NbiAynSz4y3qijmY',
+        age: 'Tranche d\'âge : Selon disponibilité du groupe',
+        schedule: 'Horaires : Selon disponibilité',
+        availability: 'Selon disponibilité — demande ouverte',
+        description: 'Ateliers sensoriels et manipulation de matériel pédagogique favorisant l\'autonomie, la concentration et la curiosité.'
+      },
+      {
+        id: 'grammaire-expression',
+        category: 'arabe',
+        categoryLabel: 'Langue arabe',
+        badgeClass: 'bg-cat-arabe-bg text-cat-arabe',
+        title: 'Grammaire et expression',
+        fullTitle: 'Langue arabe — Grammaire et expression',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBomcW3kIVG6XMUDTXhM0Aj8SmyQ79giBtRlJs4At1H8gidmDBR48n3aUW7lWWQJnKWBRG48M1qylOgqpFlQoHfysyvMC8oNPgJUPic91HWe6116VkHwtmL2P8n5ReFcdYLxoyZzdC3a5ZbiJ3d98wzkNoMcXz0ln0r22xnk0nQ13iHiPiTAS_nRPyKeyOBguJyUzyKCs0ja-d1Gvf8TiFSW32CRvOQABft12cMEdVmfMhD',
+        age: 'Tranche d\'âge : Enfants & Adolescents (à confirmer)',
+        schedule: 'Horaires : À confirmer selon le niveau',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Maîtrise des règles grammaticales, enrichissement du lexique et structuration de l\'expression écrite et orale en arabe.'
+      },
+      {
+        id: 'ateliers-application',
+        category: 'arabe',
+        categoryLabel: 'Langue arabe',
+        badgeClass: 'bg-cat-arabe-bg text-cat-arabe',
+        title: 'Ateliers d\'application et exercices',
+        fullTitle: 'Langue arabe — Ateliers d\'application et exercices',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBomcW3kIVG6XMUDTXhM0Aj8SmyQ79giBtRlJs4At1H8gidmDBR48n3aUW7lWWQJnKWBRG48M1qylOgqpFlQoHfysyvMC8oNPgJUPic91HWe6116VkHwtmL2P8n5ReFcdYLxoyZzdC3a5ZbiJ3d98wzkNoMcXz0ln0r22xnk0nQ13iHiPiTAS_nRPyKeyOBguJyUzyKCs0ja-d1Gvf8TiFSW32CRvOQABft12cMEdVmfMhD',
+        age: 'Tranche d\'âge : Enfants & Adolescents (à confirmer)',
+        schedule: 'Horaires : À confirmer par l\'académie',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Mise en pratique concrète des notions de langue arabe à travers des exercices guidés et des ateliers de rédaction.'
+      },
+      {
+        id: 'activites-manuelles',
+        category: 'creatifs',
+        categoryLabel: 'Ateliers créatifs',
+        badgeClass: 'bg-cat-creatif-bg text-cat-creatif',
+        title: 'Activités manuelles',
+        fullTitle: 'Ateliers créatifs — Activités manuelles',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAeyM_Prp7HYL7hv69gr7HOn_XbfvRQASkI2mDS3VDdJGXO_avgqS_u75khPMs7kEsz1H7dLToIIRiwmQAD17JSkqEH-ws8TIyhK6BwOtWDFuGbVRryci-jUCW3kDiZiZancLyNmMsAf_EOzYSghrttrHyhuuy56pyhgyGoQrtL7OprxEDSqwEAQrMGH_zBtGOV408ZSGfhhlJiEenQ7d0VKBvdCqgT1lfs7g10U8xYQWZES3g',
+        age: 'Tranche d\'âge : Enfants & Adolescents (à confirmer)',
+        schedule: 'Horaires : Ateliers hebdomadaires (à confirmer)',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Stimuler la motricité fine, l\'imagination et le plaisir de réaliser des objets concrets étape par étape.'
+      },
+      {
+        id: 'ateliers-artistiques',
+        category: 'creatifs',
+        categoryLabel: 'Ateliers créatifs',
+        badgeClass: 'bg-cat-creatif-bg text-cat-creatif',
+        title: 'Ateliers artistiques',
+        fullTitle: 'Ateliers créatifs — Ateliers artistiques',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAeyM_Prp7HYL7hv69gr7HOn_XbfvRQASkI2mDS3VDdJGXO_avgqS_u75khPMs7kEsz1H7dLToIIRiwmQAD17JSkqEH-ws8TIyhK6BwOtWDFuGbVRryci-jUCW3kDiZiZancLyNmMsAf_EOzYSghrttrHyhuuy56pyhgyGoQrtL7OprxEDSqwEAQrMGH_zBtGOV408ZSGfhhlJiEenQ7d0VKBvdCqgT1lfs7g10U8xYQWZES3g',
+        age: 'Tranche d\'âge : Enfants & Adolescents (à confirmer)',
+        schedule: 'Horaires : Ateliers hebdomadaires (à confirmer)',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Exploration du dessin, de la couleur et des techniques d\'expression plastique dans un environnement inspirant.'
+      },
+      {
+        id: 'creation-decoration',
+        category: 'creatifs',
+        categoryLabel: 'Ateliers créatifs',
+        badgeClass: 'bg-cat-creatif-bg text-cat-creatif',
+        title: 'Création et décoration',
+        fullTitle: 'Ateliers créatifs — Création et décoration',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAeyM_Prp7HYL7hv69gr7HOn_XbfvRQASkI2mDS3VDdJGXO_avgqS_u75khPMs7kEsz1H7dLToIIRiwmQAD17JSkqEH-ws8TIyhK6BwOtWDFuGbVRryci-jUCW3kDiZiZancLyNmMsAf_EOzYSghrttrHyhuuy56pyhgyGoQrtL7OprxEDSqwEAQrMGH_zBtGOV408ZSGfhhlJiEenQ7d0VKBvdCqgT1lfs7g10U8xYQWZES3g',
+        age: 'Tranche d\'âge : Enfants & Adolescents (à confirmer)',
+        schedule: 'Horaires : Selon le calendrier des ateliers',
+        availability: 'Inscriptions ouvertes (sur demande)',
+        description: 'Conception d\'objets décoratifs originaux alliant sens esthétique, créativité et savoir-faire manuel.'
+      }
+    ];
+
+    function renderPrograms(filter) {
+      const grid = document.getElementById('programs-grid');
+      const items = filter === 'all' ? PROGRAMS_CATALOG : PROGRAMS_CATALOG.filter(p => p.category === filter);
+      grid.innerHTML = items.map(p => `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="flex flex-col bg-surface rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-state-change h-full"
+        >
+          <div class="relative aspect-[16/10] bg-surface-container overflow-hidden">
+            <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover">
+            <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-3 py-1 rounded-full ${p.badgeClass} font-label text-label-sm shadow-sm">
+              ${p.categoryLabel}
+            </span>
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">${p.title}</h3>
+              <div class="flex flex-col gap-1 font-label text-label-sm text-on-surface-variant">
+                <span>${p.age}</span>
+                <span>${p.schedule}</span>
+                <span class="text-cat-soutien">${p.availability}</span>
+              </div>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex-1">
+              ${p.description}
+            </p>
+            <footer class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <a
+                href="../detail-programme/DetailProgramme.html?program=${p.id}"
+                class="flex-1 inline-flex items-center justify-center px-gutter-md py-2.5 rounded-DEFAULT bg-primary text-on-primary font-label hover:bg-on-primary-container transition-colors duration-state-change text-center"
+              >
+                <span data-design-text-token="label-lg" class="text-label-lg">Découvrir le programme</span>
+              </a>
+              <button
+                type="button"
+                onclick="openRegistrationModal('${p.fullTitle.replace(/'/g, "\\'")}')"
+                class="inline-flex items-center justify-center px-gutter-md py-2.5 rounded-DEFAULT bg-secondary text-on-secondary font-label hover:bg-secondary-container transition-colors duration-state-change"
+              >
+                <span data-design-text-token="label-lg" class="text-label-lg">Inscrire mon enfant</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterPrograms(category, btnEl) {
+      document.querySelectorAll('.filter-tab').forEach(tab => {
+        tab.setAttribute('aria-selected', 'false');
+        tab.classList.remove('bg-primary', 'text-on-primary');
+        tab.classList.add('bg-surface-container', 'text-on-surface-variant');
+      });
+      if (btnEl) {
+        btnEl.setAttribute('aria-selected', 'true');
+        btnEl.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        btnEl.classList.add('bg-primary', 'text-on-primary');
+      }
+      renderPrograms(category);
+    }
+
+    function openRegistrationModal(programName) {
+      const dialog = document.getElementById('registration-modal');
+      const select = document.getElementById('reg-program');
+      const conf = document.getElementById('modal-reg-confirmation');
+      conf.classList.add('hidden');
+      if (programName && select) {
+        select.value = programName;
+      }
+      if (dialog && typeof dialog.showModal === 'function') {
+        dialog.showModal();
+      }
+    }
+
+    function closeRegistrationModal() {
+      const dialog = document.getElementById('registration-modal');
+      if (dialog && typeof dialog.close === 'function') {
+        dialog.close();
+      }
+    }
+
+    function submitRegistrationForm(e) {
+      e.preventDefault();
+      const parentName = document.getElementById('reg-parent-name').value;
+      const childName = document.getElementById('reg-child-name').value;
+      const program = document.getElementById('reg-program').value;
+      const conf = document.getElementById('modal-reg-confirmation');
+      const confText = document.getElementById('modal-reg-confirmation-text');
+      confText.textContent = `Merci ${parentName}. La demande pour ${childName} (${program}) a bien été préparée.`;
+      conf.classList.remove('hidden');
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    renderPrograms('all');
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Jupiter Academy",
+  "description": "Plateforme d'activités éducatives, de formations et d'ateliers créatifs pour enfants et adolescents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-navy: #18243C;
+  --color-on-deep-navy: #FFFFFF;
+  --color-gold: #D4A23E;
+  --color-on-gold: #18243C;
+  --color-silver: #AEB6C0;
+  --color-on-silver: #18243C;
+  --color-light-background: #F5F6F8;
+
+  --color-primary: #18243C;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #D8E2FF;
+  --color-on-primary-container: #0F1B33;
+
+  --color-secondary: #D4A23E;
+  --color-on-secondary: #18243C;
+  --color-secondary-container: #FFEED7;
+  --color-on-secondary-container: #271900;
+
+  --color-surface: #FFFFFF;
+  --color-surface-container-low: #FCFCFF;
+  --color-surface-container: #F5F6F8;
+  --color-surface-container-high: #EAF1FC;
+
+  --color-on-surface: #18243C;
+  --color-on-surface-variant: #404850;
+  --color-outline: #707881;
+  --color-outline-variant: #DBE3EE;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-success: #14532D;
+  --color-on-success: #FFFFFF;
+
+  --color-cat-langues: #1E40AF;
+  --color-cat-langues-bg: #EFF6FF;
+  --color-cat-soutien: #0F766E;
+  --color-cat-soutien-bg: #F0FDFA;
+  --color-cat-prep: #7C5800;
+  --color-cat-prep-bg: #FFEED7;
+  --color-cat-arabe: #9A3412;
+  --color-cat-arabe-bg: #FFF7ED;
+  --color-cat-creatif: #6D28D9;
+  --color-cat-creatif-bg: #F5F3FF;
+
+  --font-display: "Playfair Display", "Cairo", Georgia, serif;
+  --font-headline: "Playfair Display", "Cairo", Georgia, serif;
+  --font-title: "Raleway", "Cairo", system-ui, sans-serif;
+  --font-body: "Raleway", "Cairo", system-ui, sans-serif;
+  --font-label: "Raleway", "Cairo", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", "Cairo", monospace;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html[lang="ar"] body,
+  html[lang="ar"] .font-display,
+  html[lang="ar"] .font-headline,
+  html[lang="ar"] .font-title,
+  html[lang="ar"] .font-body,
+  html[lang="ar"] .font-label {
+    font-family: "Cairo", system-ui, sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

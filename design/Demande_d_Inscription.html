@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demande d&#39;Inscription — Jupiter Academy</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4772bc94ebe0009c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#18243C',
+        'on-deep-navy': '#FFFFFF',
+        'gold': '#D4A23E',
+        'on-gold': '#18243C',
+        'silver': '#AEB6C0',
+        'on-silver': '#18243C',
+        'light-background': '#F5F6F8',
+        'white': '#FFFFFF',
+        'primary': '#18243C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D8E2FF',
+        'on-primary-container': '#0F1B33',
+        'secondary': '#D4A23E',
+        'on-secondary': '#18243C',
+        'secondary-container': '#FFEED7',
+        'on-secondary-container': '#271900',
+        'surface': '#FFFFFF',
+        'surface-container-low': '#FCFCFF',
+        'surface-container': '#F5F6F8',
+        'surface-container-high': '#EAF1FC',
+        'on-surface': '#18243C',
+        'on-surface-variant': '#404850',
+        'outline': '#707881',
+        'outline-variant': '#DBE3EE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#14532D',
+        'on-success': '#FFFFFF',
+        'cat-langues': '#1E40AF',
+        'cat-langues-bg': '#EFF6FF',
+        'cat-soutien': '#0F766E',
+        'cat-soutien-bg': '#F0FDFA',
+        'cat-prep': '#7C5800',
+        'cat-prep-bg': '#FFEED7',
+        'cat-arabe': '#9A3412',
+        'cat-arabe-bg': '#FFF7ED',
+        'cat-creatif': '#6D28D9',
+        'cat-creatif-bg': '#F5F3FF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-screen flex flex-col bg-surface-container text-on-surface font-body">
+
+  <!-- Header / Navigation (Shell Parity) -->
+  <header class="sticky top-0 z-40 bg-primary text-on-primary border-b border-silver/20">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+      <a href="../accueil/Accueil.html" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWheWizsLDfs5F_vDsyAsNksPlRf4iiAfxIu2o7syJzpRitkxHok1044ZwLrcuy1PUtF1vTfY0zdFyhjeRy2lypXp4fXSYzFWXdpPX_C8bHMSG4EYzo_5vsj9Pu9c-gI1XLbNA2nv_Mv2a8kL0YYUr8el9qvFtOypJsyXEjvzvARd6mkzx4LM7EoSArVQq0C3yirdTLugu_4SQABXI0LEhEv9F_oujx0-HoYsKvQeC5dJHHr2DS2cF0jI" alt="Logo Jupiter Academy" class="w-11 h-11 rounded-DEFAULT object-cover border border-secondary/40" data-stitch-original-src="af0f8f40a4d7553e===../../uploads/893978781_1026928283791349_7330595170767-f9a4b6.jpg">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md sm:text-title-lg text-on-primary leading-tight">Jupiter Academy</span>
+          <span class="hidden sm:block font-label text-label-sm text-silver">Activités &amp; Formations</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigation principale" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="../accueil/Accueil.html" class="font-label text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change">Accueil</a>
+        <a href="../categorie-activites/CategorieActivites.html" class="font-label text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change">Activités</a>
+        <a href="../detail-programme/DetailProgramme.html" class="font-label text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change">Programmes</a>
+        <a href="../accueil/Accueil.html#galerie" class="font-label text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change">Galerie</a>
+        <a href="../accueil/Accueil.html#accompagnement" class="font-label text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change">Parents</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="../categorie-activites/CategorieActivites.html" class="inline-flex items-center justify-center gap-1.5 sm:gap-gutter-sm px-3 sm:px-gutter-md py-2 sm:py-2.5 rounded-DEFAULT border border-silver/40 text-on-primary font-label text-label-sm sm:text-label-lg hover:bg-surface/10 transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Activités</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-gutter-xl lg:py-section">
+    <div class="max-w-5xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left: Context & Parent Reassurance -->
+      <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm mb-3">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">edit_calendar</span>
+            <span>Inscription directe</span>
+          </span>
+          <h1 class="font-display text-display-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+            Inscrire mon enfant
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant mt-2 text-pretty">
+            Complétez ce formulaire pour transmettre une demande d&#39;inscription à Jupiter Academy. Le programme choisi est automatiquement sélectionné.
+          </p>
+        </div>
+
+        <div class="bg-surface rounded-lg border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-title text-title-md text-on-surface">Comment se déroule la suite ?</h2>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant">
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-secondary mt-0.5" aria-hidden="true">looks_one</span>
+              <span>Vous indiquez les coordonnées et le programme souhaité.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-secondary mt-0.5" aria-hidden="true">looks_two</span>
+              <span>L&#39;académie vérifie l&#39;âge, le groupe et les horaires disponibles.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-secondary mt-0.5" aria-hidden="true">looks_3</span>
+              <span>Un conseiller vous contacte pour finaliser l&#39;inscription.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Right: Registration Form -->
+      <div class="lg:col-span-7 bg-surface rounded-xl border border-outline-variant p-gutter-lg lg:p-gutter-xl shadow-sm">
+        <form id="page-registration-form" onsubmit="handlePageSubmit(event)" class="flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Nom du parent *</span>
+              <input required type="text" id="page-parent-name" placeholder="Ex. Nadia Benali" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary-container">
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Nom de l&#39;enfant *</span>
+              <input required type="text" id="page-child-name" placeholder="Ex. Yasmine Benali" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary-container">
+            </label>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Âge de l&#39;enfant *</span>
+              <input required type="number" min="3" max="18" id="page-child-age" placeholder="Ex. 10" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary-container">
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Numéro de téléphone *</span>
+              <input required type="tel" id="page-phone" placeholder="Ex. 06 00 00 00 00" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary-container">
+            </label>
+          </div>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Adresse e-mail (optionnel)</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-title-md text-on-surface-variant" aria-hidden="true">mail</span>
+              <input type="email" id="page-email" placeholder="parent@exemple.com" inputmode="email" class="w-full rounded-DEFAULT border border-outline-variant bg-surface pl-10 pr-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary-container">
+            </div>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-on-surface">Programme souhaité *</span>
+            <select required id="page-program" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+              <option value>Choisir un programme...</option>
+              <option value="Langues — Français">Langues — Français</option>
+              <option value="Langues — Anglais">Langues — Anglais</option>
+              <option value="Soutien scolaire — Accompagnement scolaire">Soutien scolaire — Accompagnement scolaire</option>
+              <option value="Soutien scolaire — Renforcement des apprentissages">Soutien scolaire — Renforcement des apprentissages</option>
+              <option value="Préparation scolaire — Programme préparatoire">Préparation scolaire — Programme préparatoire</option>
+              <option value="Préparation scolaire — Initiation aux matières fondamentales">Préparation scolaire — Initiation aux matières fondamentales</option>
+              <option value="Préparation scolaire — Activités Montessori">Préparation scolaire — Activités Montessori</option>
+              <option value="Langue arabe — Grammaire et expression">Langue arabe — Grammaire et expression</option>
+              <option value="Langue arabe — Ateliers d&#39;application et exercices">Langue arabe — Ateliers d&#39;application et exercices</option>
+              <option value="Ateliers créatifs — Activités manuelles">Ateliers créatifs — Activités manuelles</option>
+              <option value="Ateliers créatifs — Ateliers artistiques">Ateliers créatifs — Ateliers artistiques</option>
+              <option value="Ateliers créatifs — Création et décoration">Ateliers créatifs — Création et décoration</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-on-surface">Message complémentaire</span>
+            <textarea id="page-message" rows="4" placeholder="Précisez vos disponibilités ou toute question sur le programme..." class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary-container"></textarea>
+          </label>
+
+          <div id="page-confirmation" class="hidden p-gutter-md rounded-lg bg-cat-soutien-bg border border-cat-soutien/30 flex flex-col gap-1">
+            <div class="flex items-center gap-gutter-sm font-title text-title-md text-cat-soutien">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+              <span>Demande d&#39;inscription validée dans le prototype</span>
+            </div>
+            <p id="page-confirmation-text" class="font-body text-body-md text-on-surface"></p>
+            <p class="font-label text-label-sm text-on-surface-variant">
+              Information importante : ce prototype interactif ne dispose pas encore de serveur connecté ; votre demande n&#39;a pas été réellement transmise ni enregistrée.
+            </p>
+          </div>
+
+          <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded-DEFAULT bg-secondary text-on-secondary font-label hover:bg-secondary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg">Envoyer la demande d&#39;inscription</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer (Shell Parity) -->
+  <footer class="bg-primary text-on-primary border-t border-silver/20 py-gutter-xl">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWheWizsLDfs5F_vDsyAsNksPlRf4iiAfxIu2o7syJzpRitkxHok1044ZwLrcuy1PUtF1vTfY0zdFyhjeRy2lypXp4fXSYzFWXdpPX_C8bHMSG4EYzo_5vsj9Pu9c-gI1XLbNA2nv_Mv2a8kL0YYUr8el9qvFtOypJsyXEjvzvARd6mkzx4LM7EoSArVQq0C3yirdTLugu_4SQABXI0LEhEv9F_oujx0-HoYsKvQeC5dJHHr2DS2cF0jI" alt="Logo Jupiter Academy" class="w-10 h-10 rounded-DEFAULT object-cover" data-stitch-original-src="af0f8f40a4d7553e===../../uploads/893978781_1026928283791349_7330595170767-f9a4b6.jpg">
+          <span class="font-headline text-title-lg text-on-primary">Jupiter Academy</span>
+        </div>
+        <p class="font-body text-body-md text-silver max-w-xs">
+          Plateforme d&#39;activités éducatives, de formations et d&#39;ateliers créatifs pour enfants et adolescents.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-secondary">Explorer les activités</h3>
+        <nav aria-label="Navigation pied de page" class="flex flex-col gap-1.5">
+          <a href="../categorie-activites/CategorieActivites.html?cat=langues" class="font-body text-body-md text-silver hover:text-on-primary">Langues (Français, Anglais)</a>
+          <a href="../categorie-activites/CategorieActivites.html?cat=soutien" class="font-body text-body-md text-silver hover:text-on-primary">Soutien scolaire</a>
+          <a href="../categorie-activites/CategorieActivites.html?cat=preparation" class="font-body text-body-md text-silver hover:text-on-primary">Préparation scolaire</a>
+          <a href="../categorie-activites/CategorieActivites.html?cat=arabe" class="font-body text-body-md text-silver hover:text-on-primary">Langue arabe</a>
+          <a href="../categorie-activites/CategorieActivites.html?cat=creatifs" class="font-body text-body-md text-silver hover:text-on-primary">Ateliers créatifs</a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-secondary">Inscription directe</h3>
+        <p class="font-body text-body-md text-silver">
+          Une question sur un programme ou les horaires ? Envoyez une demande d&#39;inscription en ligne.
+        </p>
+        <a href="Inscription.html" class="self-start inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-DEFAULT bg-secondary text-on-secondary font-label text-label-lg hover:bg-secondary-container transition-colors duration-state-change">
+          <span>Inscrire mon enfant</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const preselectedProgram = params.get('program');
+    if (preselectedProgram) {
+      const select = document.getElementById('page-program');
+      if (select) select.value = preselectedProgram;
+    }
+
+    function handlePageSubmit(e) {
+      e.preventDefault();
+      const parentName = document.getElementById('page-parent-name').value;
+      const childName = document.getElementById('page-child-name').value;
+      const age = document.getElementById('page-child-age').value;
+      const program = document.getElementById('page-program').value;
+      const conf = document.getElementById('page-confirmation');
+      const confText = document.getElementById('page-confirmation-text');
+      confText.textContent = `Merci ${parentName}. Votre demande pour ${childName} (${age} ans) concernant « ${program} » est prête.`;
+      conf.classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>
