@@ -22,6 +22,7 @@ export function AcademyImage({
     if (variant === 'logo') {
       return (
         <div
+          role="img"
           aria-label={alt}
           className={`flex items-center justify-center bg-secondary text-on-secondary font-headline font-bold select-none ${className}`}
         >

@@ -1,4 +1,10 @@
 import type { Language } from '../i18n/translations';
+import heroAcademyImg from '../assets/images/hero_academy_1796897387376.jpg';
+import catLanguesImg from '../assets/images/cat_langues_1796897385785.jpg';
+import catSoutienImg from '../assets/images/cat_soutien_1796897386549.jpg';
+import catPreparationImg from '../assets/images/cat_preparation_1796897386730.jpg';
+import catCreatifsImg from '../assets/images/cat_creatifs_1796897387824.jpg';
+import catArabeImg from '../assets/images/cat_arabe_1796897389897.jpg';
 
 export type CategoryId = 'langues' | 'soutien' | 'preparation' | 'arabe' | 'creatifs';
 
@@ -74,14 +80,14 @@ export interface RegistrationRecord {
 }
 
 export const ACADEMY_IMAGES = {
-  logo: 'https://lh3.googleusercontent.com/aida/ALJJyrBWheWizsLDfs5F_vDsyAsNksPlRf4iiAfxIu2o7syJzpRitkxHok1044ZwLrcuy1PUtF1vTfY0zdFyhjeRy2lypXp4fXSYzFWXdpPX_C8bHMSG4EYzo_5vsj9Pu9c-gI1XLbNA2nv_Mv2a8kL0YYUr8el9qvFtOypJsyXEjvzvARd6mkzx4LM7EoSArVQq0C3yirdTLugu_4SQABXI0LEhEv9F_oujx0-HoYsKvQeC5dJHHr2DS2cF0jI',
-  hero: 'https://lh3.googleusercontent.com/aida/ALJJyrBtO0MDZA0owdTENrHyOTSr64pgQPKzqqG9Cn4NdtsKt4akSVpudv8OysCJHwwmsrg5sOh9FpTTxURh7-R2WbEQiQVIZcm6Xo1beQ0moZpCxp-WuyVwYB9VLQjhO16ppSvkRQkX3pfUz9kFtIWo96K-ZZirFT739mC4ZsXIEX5Vi475GT9SUmP8FzDZNNF28jSVizSDuvOVtepfp2TQwBEmo9Tm_OWLUiUweXOcZPwQSpMi9do',
-  langues: 'https://lh3.googleusercontent.com/aida/ALJJyrBiuHSVeCHYcJLEFrSDmPROj8-YsgMTJIisLE8EKzfFW-mJgIWomeYH4ec82nIPjvvjlVqkS_EwVvBEXltQm0x45T4eNYO5Ezanj2cKiRFAo1PkFg1CJq7cf3Ozi9T85kWjdQ3T4lDtdMS72LVhBRaiZNN4kmwGsuRlYIyhh_uaYaD7gpQ9q-pVzbOKt56sp4DwqH5e2To0fMd1sllx5d59PqqJNU4wbprT146OJigFhQChUsc',
-  soutien: 'https://lh3.googleusercontent.com/aida/ALJJyrBoZ1T-35yfsMQriFJrFsFO6pi0oobjg-xrn3HGY1DUuDgzvcIWTBsr-ts_i_rcfYxoatrCF7uRcIPGfs-z6gi56NTTIXsJo-JtFlRr84b7UeDh6VAqXbkNpzbICHZ8Jz8R6ETHp4Qsfbks4pBbp8E6AGkXD3OSgkBqlFugNQSjg27y7j1jUnXNMcjNgdM6XCPZonFcbgqzuMDLaT3TStrKlfA21DVn1WvybiULMbeaq5eAlzQ',
-  creatifs: 'https://lh3.googleusercontent.com/aida/ALJJyrAeyM_Prp7HYL7hv69gr7HOn_XbfvRQASkI2mDS3VDdJGXO_avgqS_u75khPMs7kEsz1H7dLToIIRiwmQAD17JSkqEH-ws8TIyhK6BwOtWDFuGbVRryci-jUCW3kDiZiZancLyNmMsAf_EOzYSghrttrHyhuuy56pyhgyGoQrtL7OprxEDSqwEAQrMGH_zBtGOV408ZSGfhhlJiEenQ7d0VKBvdCqgT1lfs7g10U8xYQWZES3g',
-  preparation: 'https://lh3.googleusercontent.com/aida/ALJJyrD755kPGb7gowcyDRPM4B4DURGqSLAK-y9TIAVH5og05K34fnZS_bQ4xaIdvwKB2gbXb3klH8NTigNKMuWUM9_7oKyvrr14G2RO1B8FdObxPIYkZi2aDvxvRAo-8gwPaTdc28WtMxQmzg_WwOofcOI5qNdUA_C2rMEBlLFTJRO3uxvR8_oFOZ7LnSs2qy7ptwY0AhR91wb7Doh0vILH8Oj0-dL3JQ2NbiAynSz4y3qijmY',
-  teenWorkshop: 'https://lh3.googleusercontent.com/aida/ALJJyrCaraKz8Sjmd3X9UbFv-iWvC1xLpSozcbfI7iReK00LS-VKVn0XMQjm1ES_OyBWRttRL0-mk4plI2uaxuQTliQguKnVsKl7Kwyi329YwCDbdL_37cffQjHOfjzS7203YR4JsnTtdCp-lL4FU3I4B1nPIHDkoSBIl7DNW3Y3pCI1HCnhSdGk1qFDlNNCpcin3qyvRm1Ti3gbcTuhQKg1ua9yTIlGMv3SVyobVVttVEIBVF8MllHePyo-Vd7lDEGbQA',
-  arabe: 'https://lh3.googleusercontent.com/aida/ALJJyrBomcW3kIVG6XMUDTXhM0Aj8SmyQ79giBtRlJs4At1H8gidmDBR48n3aUW7lWWQJnKWBRG48M1qylOgqpFlQoHfysyvMC8oNPgJUPic91HWe6116VkHwtmL2P8n5ReFcdYLxoyZzdC3a5ZbiJ3d98wzkNoMcXz0ln0r22xnk0nQ13iHiPiTAS_nRPyKeyOBguJyUzyKCs0ja-d1Gvf8TiFSW32CRvOQABft12cMEdVmfMhD',
+  logo: '/assets/aistudio/893978781_1026928283791349_7330595170767798546_n_f9a4b63e.jpeg',
+  hero: heroAcademyImg,
+  langues: catLanguesImg,
+  soutien: catSoutienImg,
+  creatifs: catCreatifsImg,
+  preparation: catPreparationImg,
+  teenWorkshop: heroAcademyImg,
+  arabe: catArabeImg,
 } as const;
 
 const CATEGORIES_BY_LANG: Record<Language, Record<CategoryId, CategoryInfo>> = {
